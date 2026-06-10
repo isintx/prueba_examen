@@ -35,6 +35,8 @@ public static int calculate(String operation, int num1, int num2) {
                 return divide(num1, num2);
             default:
                 throw new IllegalArgumentException("Operación no soportada");
+            case "resta":
+                return resta(num1, num2);
         }
     }
 
@@ -54,4 +56,10 @@ public static int calculate(String operation, int num1, int num2) {
     public static void showResult(String operation, int result) {
         System.out.println("El resultado de la operación \"" + operation + "\" es: " + result);
     }
+    public static int suma(int num1, int num2) {
+        return num1 + num2;
+    }
+    public static int resta(int num1, int num2) {
+    return num1 - num2;
+    }   
 }
